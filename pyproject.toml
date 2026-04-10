@@ -1,0 +1,9 @@
+[project]
+name = "opencode-conversation-logger"
+version = "1.1.0"
+description = "Capture Open Code conversations with latency metrics via MITM proxy"
+requires-python = ">=3.10"
+dependencies = [
+    "mitmproxy>=10.0.0",
+    "orjson>=3.9.0",
+]

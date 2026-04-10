@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+logs/*.json
+*.pyc
+.DS_Store
+.trace-extractor/
+.config/
